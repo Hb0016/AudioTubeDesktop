@@ -1,0 +1,5 @@
+body { width: 270px; margin: 0; padding: 14px; font-family: system-ui, sans-serif; font-size: 14px; }
+h1 { font-size: 16px; margin: 0 0 12px; }
+label { display: block; margin-bottom: 12px; line-height: 1.3; }
+small { color: #777; }
+.note { color: #777; font-size: 12px; margin: 0; }

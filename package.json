@@ -1,0 +1,24 @@
+{
+  "name": "audio-tube",
+  "productName": "Audio Tube",
+  "version": "1.0.0",
+  "description": "YouTube Music desktop wrapper that keeps playing in the background",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.example.audiotube",
+    "productName": "Audio Tube",
+    "files": ["main.js", "assets/**"],
+    "icon": "assets/icon.png",
+    "win": { "target": "nsis" },
+    "linux": { "target": "AppImage", "category": "AudioVideo" },
+    "mac": { "target": "dmg", "category": "public.app-category.music" }
+  }
+}
