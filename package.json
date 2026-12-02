@@ -15,7 +15,7 @@
   "build": {
     "appId": "com.example.audiotube",
     "productName": "Audio Tube",
-    "files": ["main.js", "assets/**"],
+    "files": ["main.js", "preload.js", "settings.html", "assets/**"],
     "icon": "assets/icon.png",
     "win": { "target": "nsis" },
     "linux": { "target": "AppImage", "category": "AudioVideo" },
